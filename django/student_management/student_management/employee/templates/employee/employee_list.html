@@ -1,0 +1,32 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee List</title>
+</head>
+<body>
+
+    <h1>Employee Management System</h1>
+    <h2>All Employees</h2>
+
+    {% for emp in employees %}
+
+        <h3>
+            <a href="{% url 'employee_detail' emp.id %}">
+                {{ emp.emp_name }}
+            </a>
+        </h3>
+
+        <p>Salary: {{ emp.emp_salary }}</p>
+        <p>Experience: {{ emp.emp_experience }} years</p>
+        <p>Department: {{ emp.department.dept_name }}</p>
+
+        <hr>
+
+    {% empty %}
+        <p>No employees found.</p>
+    {% endfor %}
+
+</body>
+</html>
+```

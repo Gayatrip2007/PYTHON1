@@ -1,0 +1,34 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Database files
+*.sqlite3
+*.db
+
+# Django generated files
+staticfiles/
+media/
+
+# Editor settings
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Archive files
+*.zip
+
+# Secret keys
+secrets.py

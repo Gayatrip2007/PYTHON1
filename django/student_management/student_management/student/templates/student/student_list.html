@@ -1,0 +1,17 @@
+
+<h1>Student List</h1>
+
+<a href="{% url 'student_add' %}">Add New Student</a>
+
+<hr>
+
+{% for student in students %}
+    <p>
+        {{ student.name }}
+        <a href="{% url 'student_detail' student.pk %}">
+            View Details
+        </a>
+    </p>
+{% empty %}
+    <p>No students available.</p>
+{% endfor %}
