@@ -1,0 +1,29 @@
+
+{% extends 'members/base.html' %}
+
+{% block content %}
+
+<div class="card shadow p-4">
+
+    <h3>Delete Member</h3>
+
+    <p>
+        Are you sure you want to delete
+        <strong>{{ member.name }}</strong>?
+    </p>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <button type="submit" class="btn btn-danger">
+            Yes, Delete
+        </button>
+
+        <a href="{% url 'member_list' %}" class="btn btn-secondary">
+            Cancel
+        </a>
+    </form>
+
+</div>
+
+{% endblock %}

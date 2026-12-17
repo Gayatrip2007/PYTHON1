@@ -1,0 +1,50 @@
+
+{% extends 'members/base.html' %}
+
+{% block content %}
+
+<h2 class="mb-4">Gym Dashboard</h2>
+
+<div class="row g-3">
+
+    <div class="col-md-3">
+        <div class="card bg-primary text-white p-3 shadow">
+            <h5>Total Members</h5>
+            <h2>{{ total_members }}</h2>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card bg-success text-white p-3 shadow">
+            <h5>Basic Members</h5>
+            <h2>{{ basic_members }}</h2>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card bg-warning p-3 shadow">
+            <h5>Standard Members</h5>
+            <h2>{{ standard_members }}</h2>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card bg-danger text-white p-3 shadow">
+            <h5>Premium Members</h5>
+            <h2>{{ premium_members }}</h2>
+        </div>
+    </div>
+
+</div>
+
+<div class="mt-4">
+    <a href="{% url 'member_list' %}" class="btn btn-dark">
+        View All Members
+    </a>
+
+    <a href="{% url 'add_member' %}" class="btn btn-primary">
+        Add New Member
+    </a>
+</div>
+
+{% endblock %}
